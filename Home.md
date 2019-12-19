@@ -1,7 +1,7 @@
 Welcome to the GenkaiSyuraku wiki!
 
 
-# 操作方法（タイトル）
+# 操作方法（タイトル画面）
 
 |入力|説明|
 |:---|:---|
